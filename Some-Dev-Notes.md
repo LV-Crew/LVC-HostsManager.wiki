@@ -13,5 +13,5 @@
 <br>
 <h3><b>For branding:</b></h3>
 - Default Icons from https://icons8.com<br>
-- Windows Icon generated with http://icoconvert.com/
+- Windows Icon generated with http://icoconvert.com/<br>
 - Homepage favicons generated with https://www.favicon-generator.org/<br>
