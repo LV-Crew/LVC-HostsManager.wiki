@@ -69,6 +69,25 @@ To-Dos Milestone 'More Moneytising':<br>
 - Better Antivirus handling (detection, warning, management)<br>
 <br>
 <br>
+To-Dos Milestone 'Cookiemonster':<br>
+- Manage Cookies Firefox, Thunderbird, Chrome, Opera, IE, Edge<br>
+- Manage Cookies CCleaner (INI+Registry), System SpeedUp<br>
+  (Path CCleaner-INI: C:\Program Files\CCleaner\ccleaner.ini)<br>
+- Import whitelist into CCleaner (Registry/INI)<br>
+- Import whitelist into NoScript (SQLite)<br>
+- Delete blacklisted Domains from the Cookies of the Browsers<br>
+- Delete blacklisted Domains from the Java-/Flash-Cookies<br>
+<br>
+<br>
+To-Dos Milestone 'Hack The World':<br>
+- Work with squid<br>
+- Use blacklists from squid<br>
+- Use lists from Firefox<br>
+- Use Bad-URLs-List from Avira<br>
+- Hack Diladele.Squid.Service.exe<br>
+- Hack Wefisy<br>
+<br>
+<br>
 To-Dos Milestone 'Global Domination':<br>
 :v<br>
 <br>
@@ -118,26 +137,14 @@ Some ideas:<br>
 <br>
 <br>
 Some more ideas:<br>
-- Delete blacklisted Domains from the Cookies of the Browsers<br>
-- Delete blacklisted Domains from the Java-/Flash-Cookies<br>
 - Block IP4 & IP6<br>
-- Work with squid<br>
-- Use blacklists from squid<br>
-- Use lists from Firefox<br>
-- Import whitelist into CCleaner (Registry/INI)<br>
-- Import whitelist into NoScript (SQLite)<br>
-- Bad-URLs-List from Avira<br>
 <br>
 <br>
 More notes for later:<br>
 - hostsfile temporary off<br>
 - Textfeld für eigenes hosts<br>
 - Whitelist from Blacklist rauslöschen<br>
-- C:\Program Files\CCleaner\ccleaner.ini<br>
-- create backup for first run (.HostsManager)<br>
-- Thunderbird<br>
+- Create backup for first run (.HostsManager)<br>
 - In-App Advertisment Avira<br>
-- Diladele.Squid.Service.exe<br>
 - Cookies & blocked sources (pages)<br>
-- Wefisy<br>
 - Milestone-Names in About<br>
