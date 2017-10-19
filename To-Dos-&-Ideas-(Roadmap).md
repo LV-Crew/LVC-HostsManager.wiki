@@ -11,13 +11,14 @@ Include Readme.md?<br>
 - Make new Screenshots<br>
 - Release it<br>
 - UPD sf.net<br>
+- Check with VirusTotal.com<br>
 <br>
 <br>
 To-Dos Milestone 'QA 2017/10-2':<br>
 - Blockpage intern as Blockpage (is DefaultBlankHost)<br>
 - "Downloading"-Msg<br>
 - Use Temp-Folder<br>
-- 'Replace IP':None<br>
+- 'Replace IP': None<br>
 <br>
 <br>
 To-Dos Milestone 'QA Backup':<br>
@@ -121,7 +122,7 @@ More To-Dos Hosts-Files-List:<br>
 <br>
 <br>
 To-Dos more Windows Integration:<br>
-- Place data in %PROGRAMDATA%\LV-Crew\HostsManager\<br>
+- Place data in %PROGRAMDATA%\LV-Crew\HostsManager\ (UseLocalDir.txt for archive)<br>
 <br>
 <br>
 To-Dos better Windows Integration:<br>
@@ -144,3 +145,4 @@ More notes for later:<br>
 - Text-Field fo own hosts (set IPs)<br>
 - Delete Whitelist out of Blacklist<br>
 - Cookies & blocked sources (pages)<br>
+- Deliver with own (LVC) hostsfiles<br>
