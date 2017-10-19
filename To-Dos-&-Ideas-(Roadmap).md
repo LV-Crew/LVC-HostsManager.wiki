@@ -1,9 +1,8 @@
-<h3><b>Roadmap:</b></h3>
 A 'small' roadmap in a to-dos-stlye and some ideas... ;-)<br>
 <br>
 <br>
-<h3><b>Things to do:</b></h3>
-New ones (Now):<br>
+<h3><b>Roadmap:</b></h3>
+Things to do / New ones (Now):<br>
 Include Readme.html?<br>
 Remove Readme.txt?<br>
 Use local Readme.html?<br>
@@ -18,10 +17,12 @@ To-Dos Milestone 'QA 2017/10-2':<br>
 - Blockpage intern as Blockpage (is DefaultBlankHost)<br>
 - "Downloading"-Msg<br>
 - Use Temp-Folder<br>
+- 'Replace IP':None<br>
 <br>
 <br>
 To-Dos Milestone 'QA Backup':<br>
-- 1x Auto-Backup<br>
+- Create backup for first run (1x Auto-Backup)<br>
+- .HostsManager.bak<br>
 - "Reset Host File" to Backup<br>
 - Add 'Set User DNS' to Tools<br>
 <br>
@@ -66,10 +67,12 @@ To-Dos Milestone 'NetTweaker':<br>
 <br>
 To-Dos Milestone 'More Moneytising':<br>
 - Ads on Blockpage maybe by Avira<br>
+- In-App Advertisement maybe by Avira<br>
 - Better Antivirus handling (detection, warning, management)<br>
 <br>
 <br>
 To-Dos Milestone 'Cookiemonster':<br>
+- White-/Gray-/Blacklister read data e.g. from Cookies of Browsers<br>
 - Manage Cookies Firefox, Thunderbird, Chrome, Opera, IE, Edge<br>
 - Manage Cookies CCleaner (INI+Registry), System SpeedUp<br>
   (Path CCleaner-INI: C:\Program Files\CCleaner\ccleaner.ini)<br>
@@ -123,7 +126,7 @@ To-Dos more Windows Integration:<br>
 <br>
 To-Dos better Windows Integration:<br>
 - Systray-Icon<br>
-- Schedult System Task<br>
+- Scheduled System Task: Set Time<br>
 - Start at boot<br>
 <br>
 <br>
@@ -132,19 +135,12 @@ To-Dos Blockpage(s):<br>
 <br>
 <br>
 <h3><b>Ideas:</b></h3>
-Some ideas:<br>
-- White-/Gray-/Blacklister read data e.g. from Cookies of Browsers<br>
-<br>
-<br>
-Some more ideas:<br>
 - Block IP4 & IP6<br>
+- hostsfile temporary off<br>
+- Milestone-Names in About<br>
 <br>
 <br>
 More notes for later:<br>
-- hostsfile temporary off<br>
-- Textfeld für eigenes hosts<br>
-- Whitelist from Blacklist rauslöschen<br>
-- Create backup for first run (.HostsManager)<br>
-- In-App Advertisment Avira<br>
+- Text-Field fo own hosts (set IPs)<br>
+- Delete Whitelist out of Blacklist<br>
 - Cookies & blocked sources (pages)<br>
-- Milestone-Names in About<br>
