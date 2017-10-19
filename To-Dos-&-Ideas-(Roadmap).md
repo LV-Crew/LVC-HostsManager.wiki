@@ -14,6 +14,7 @@ Include LICENSE?<br>
 To-Dos Milestone 'QA 2017/10-1':<br>
 - Blockpage intern as Blockpage (is DefaultBlankHost)<br>
 - "Downloading"-Msg<br>
+- Use Temp-Folder<br>
 <br>
 <br>
 To-Dos Milestone 'QA Backup':<br>
