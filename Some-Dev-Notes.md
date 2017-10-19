@@ -1,4 +1,4 @@
-<h3><b>Some Dev Notes:</b></h3>
+<h3><b>Some Dev-Notes:</b></h3>
 - Versioning with 2017.xx.xxa (yyyy.mm.dd + letter)<br>
 - File-Names are LV-Crew.HostsManager.xxx.xyz<br>
 <br>
