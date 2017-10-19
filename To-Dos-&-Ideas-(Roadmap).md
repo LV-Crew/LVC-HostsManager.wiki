@@ -58,7 +58,7 @@ To-Dos Milestone 'Multi-Platform/Multi-Language' (2018):<br>
 - Multi-Language support<br>
 <br>
 <br>
-To-Dos Milestone 'Net Tweaker':<br>
+To-Dos Milestone 'NetTweaker':<br>
 - Block with Firewall<br>
 - 'Manage Firewall' in Tools<br>
 - 'Close UPnP-Ports' in Tools (https://en.wikipedia.org/wiki/Universal_Plug_and_Play)<br>
@@ -139,3 +139,4 @@ More notes for later:<br>
 - Diladele.Squid.Service.exe<br>
 - Cookies & blocked sources (pages)<br>
 - Wefisy<br>
+- Milestone-Names in About<br>
