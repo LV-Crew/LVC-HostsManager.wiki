@@ -12,6 +12,8 @@ Include Readme.md?<br>
 - Release it<br>
 - UPD sf.net<br>
 - Check with VirusTotal.com<br>
+- Write-order hostsfile<br>
+- Better 'Find Duplicates'-Algorithm<br>
 <br>
 <br>
 To-Dos Milestone 'QA 2017/10-2':<br>
@@ -36,11 +38,13 @@ To-Dos Milestone 'Webserver' (2017):<br>
 - Updater http://wingup.org/<br>
 - Fix Readme.html (+ new Screenshots) + Help<br>
 - Improve Webpage<br>
+- SEO<br>
 - Add Blockpage to Webpage<br>
 - Counter for Webpage<br>
 - Counter for Blockpage on Webpage<br>
 - Move Web-Content to FUCKUP<br>
 - Link http://HM-Blockpage.LV-Crew.org to VPS<br>
+- Google Campaign<br>
 <br>
 <br>
 To-Dos Milestone 'Greyhound':<br>
