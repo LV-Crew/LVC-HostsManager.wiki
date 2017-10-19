@@ -3,27 +3,63 @@ A 'small' roadmap in a to-dos-stlye and some ideas... ;-)<br>
 <br>
 <br>
 <h3><b>Things to do:</b></h3>
-New ones:<br>
+New ones (Now):<br>
 Include Readme.html?<br>
 Remove Readme.txt?<br>
 Use local Readme.html?<br>
 Include Readme.md?<br>
 Include LICENSE?<br>
-Updater http://wingup.org/<br>
-New Whitepage<br>
-Ads for Whitepage<br>
 <br>
 <br>
-To-Dos:<br>
-- NSIS-Installer<br>
-- Internal Editor<br>
-- Web-Page<br>
-- DNS for URL 46.163.76.11<br>
+To-Dos Milestone 'QA 2017/10-1':<br>
+- Blockpage intern as Blockpage (is DefaultBlankHost)<br>
+- "Downloading"-Msg<br>
+<br>
+<br>
+To-Dos Milestone 'QA Backup':<br>
+- 1x Auto-Backup<br>
+- "Reset Host File" to Backup<br>
+<br>
+<br>
+To-Dos Milestone 'Webserver' (2017):<br>
+- Move LV-Crew.org to VPS<br>
+- Blockpage + AdSense (Google-Ads)<br>
+- Counter for Error-Page<br>
+- SSL<br>
+- Updater http://wingup.org/<br>
+- Improve Web-Page<br>
+- Move Web-Content to FUCKUP<br>
+- Link http://HostsManager.LV-Crew.org to VPS to https://github.com/LV-Crew/HostsManager<br>
+<br>
+<br>
+To-Dos Milestone 'Greyhound':<br>
+- White, Gray, Blacklisting<br>
+- AdSense in Whitelist<br>
+- Improve Internal Editor<br>
+<br>
+<br>
+To-Dos Milestone 'QA 2018':<br>
+- NSIS-Installer (NullSoft-Installer)<br>
+<br>
+<br>
+To-Dos Milestone 'Multi-Platform/Multi-Language' (2018):<br>
+- Android-Version<br>
+- Linux-/macOS-/BSD-/iOS-Port<br>
+- 64-bit-Versions<br>
+- Multi-Language support<br>
+<br>
+<br>
+To-Dos Milestone 'Net Tweaker':<br>
+- Set DNS<br>
+- Block with Firewall<br>
+<br>
+<br>
+To-Dos Milestone 'Global Domination':<br>
+:v<br>
 <br>
 <br>
 To-Dos Branding:<br>
-- Link to  http://HostsManager.LV-Crew.org<br>
-- Link http://HostsManager.LV-Crew.org to 46.163.76.11 to https://github.com/LV-Crew/HostsManager<br>
+- Improve Link to http://HostsManager.LV-Crew.org<br>
 - 'LV-Crew'-Logo<br>
 <br>
 <br>
@@ -56,16 +92,8 @@ To-Dos better Windows Integration:<br>
 - Start at boot<br>
 <br>
 <br>
-To-Dos Multi-Plattform/Multi-Language:<br>
-- 64-bit-Version<br>
-- NullSoft-Installer<br>
-- Linux-/macOS-/BSD-/Android-Port<br>
-- Multi-Language support<br>
-<br>
-<br>
 To-Dos Error-Server:<br>
-- Counter for Error-Page<br>
-- Maybe Avira & Google-Ads<br>
+- Maybe Avira<br>
 - Error-Pages per lists<br>
 <br>
 <br>
