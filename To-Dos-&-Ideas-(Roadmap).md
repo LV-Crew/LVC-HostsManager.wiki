@@ -8,7 +8,10 @@ Include Readme.html?<br>
 Remove Readme.txt?<br>
 Use local Readme.html?<br>
 Include Readme.md?<br>
-Include LICENSE?<br>
+- Include new LICENSE?<br>
+- Make new Screenshots<br>
+- Release it<br>
+- UPD sf.net<br>
 <br>
 <br>
 To-Dos Milestone 'QA 2017/10-1':<br>
@@ -20,17 +23,20 @@ To-Dos Milestone 'QA 2017/10-1':<br>
 To-Dos Milestone 'QA Backup':<br>
 - 1x Auto-Backup<br>
 - "Reset Host File" to Backup<br>
+- Add 'Set User DNS' to Tools<br>
 <br>
 <br>
 To-Dos Milestone 'Webserver' (2017):<br>
 - Move LV-Crew.org to VPS<br>
 - Blockpage + AdSense (Google-Ads)<br>
-- Counter for Error-Page<br>
+- Counter for Blockpage<br>
 - SSL<br>
 - Updater http://wingup.org/<br>
+- Fix Readme.html (+ new Screenshots) + Help<br>
 - Improve Web-Page<br>
+- Add Blockpage to Webpage<br>
 - Move Web-Content to FUCKUP<br>
-- Link http://HostsManager.LV-Crew.org to VPS to https://github.com/LV-Crew/HostsManager<br>
+- Link http://HM-Blockpage.LV-Crew.org to VPS<br>
 <br>
 <br>
 To-Dos Milestone 'Greyhound':<br>
@@ -51,7 +57,6 @@ To-Dos Milestone 'Multi-Platform/Multi-Language' (2018):<br>
 <br>
 <br>
 To-Dos Milestone 'Net Tweaker':<br>
-- Set DNS<br>
 - Block with Firewall<br>
 <br>
 <br>
