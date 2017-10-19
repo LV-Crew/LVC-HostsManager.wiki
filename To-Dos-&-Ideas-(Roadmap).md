@@ -28,13 +28,15 @@ To-Dos Milestone 'QA Backup':<br>
 <br>
 To-Dos Milestone 'Webserver' (2017):<br>
 - Move LV-Crew.org to VPS<br>
-- Blockpage + AdSense (Google-Ads)<br>
+- Blockpage + AdSense (Google-Ads) (Moneytising)<br>
 - Counter for Blockpage<br>
 - SSL<br>
 - Updater http://wingup.org/<br>
 - Fix Readme.html (+ new Screenshots) + Help<br>
-- Improve Web-Page<br>
+- Improve Webpage<br>
 - Add Blockpage to Webpage<br>
+- Counter for Webpage<br>
+- Counter for Blockpage on Webpage<br>
 - Move Web-Content to FUCKUP<br>
 - Link http://HM-Blockpage.LV-Crew.org to VPS<br>
 <br>
@@ -60,6 +62,11 @@ To-Dos Milestone 'Net Tweaker':<br>
 - Block with Firewall<br>
 - 'Manage Firewall' in Tools<br>
 - 'Close UPnP-Ports' in Tools (https://en.wikipedia.org/wiki/Universal_Plug_and_Play)<br>
+<br>
+<br>
+To-Dos Milestone 'More Moneytising':<br>
+- Ads on Blockpage maybe by Avira<br>
+- Better Antivirus handling (detection, warning, management)<br>
 <br>
 <br>
 To-Dos Milestone 'Global Domination':<br>
@@ -100,9 +107,8 @@ To-Dos better Windows Integration:<br>
 - Start at boot<br>
 <br>
 <br>
-To-Dos Error-Server:<br>
-- Maybe Avira<br>
-- Error-Pages per lists<br>
+To-Dos Blockpage(s):<br>
+- Blockpages per lists<br>
 <br>
 <br>
 <h3><b>Ideas:</b></h3>
@@ -123,19 +129,13 @@ Some more ideas:<br>
 <br>
 <br>
 More notes for later:<br>
-- hosts temp off<br>
+- hostsfile temporary off<br>
 - Textfeld für eigenes hosts<br>
 - Whitelist from Blacklist rauslöschen<br>
 - C:\Program Files\CCleaner\ccleaner.ini<br>
 - create backup for first run (.HostsManager)<br>
 - Thunderbird<br>
-- Monitising<br>
 - In-App Advertisment Avira<br>
 - Diladele.Squid.Service.exe<br>
-- Uninstaller<br>
-- Use VCRedist 2017<br>
 - Cookies & blocked sources (pages)<br>
-- wefisy<br>
-- Integrate LV-Crew/certgen (https://github.com/LV-Crew/certgen)<br>
-- Better Antivirus detection and warning<br>
-- 2 counter für alles und seite<br>
+- Wefisy<br>
