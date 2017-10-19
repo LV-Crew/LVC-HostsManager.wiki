@@ -14,7 +14,7 @@ Include Readme.md?<br>
 - UPD sf.net<br>
 <br>
 <br>
-To-Dos Milestone 'QA 2017/10-1':<br>
+To-Dos Milestone 'QA 2017/10-2':<br>
 - Blockpage intern as Blockpage (is DefaultBlankHost)<br>
 - "Downloading"-Msg<br>
 - Use Temp-Folder<br>
@@ -58,6 +58,8 @@ To-Dos Milestone 'Multi-Platform/Multi-Language' (2018):<br>
 <br>
 To-Dos Milestone 'Net Tweaker':<br>
 - Block with Firewall<br>
+- 'Manage Firewall' in Tools<br>
+- 'Close UPnP-Ports' in Tools (https://en.wikipedia.org/wiki/Universal_Plug_and_Play)<br>
 <br>
 <br>
 To-Dos Milestone 'Global Domination':<br>
