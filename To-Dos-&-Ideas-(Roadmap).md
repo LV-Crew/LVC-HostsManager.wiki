@@ -18,9 +18,13 @@ Include Readme.md?<br>
 <br>
 To-Dos Milestone 'QA 2017/10-2':<br>
 - Blockpage intern as Blockpage (is DefaultBlankHost)<br>
+- Code cleanup (Refactoring) (rename functions)<br>
 - "Downloading"-Msg<br>
 - Use Temp-Folder<br>
+- No replace of IP when URL have big letters<br>
 - 'Replace IP': None<br>
+- Antivir-Form in app or new icon + window name<br>
+- Editor-Form: icon + window name?<br>
 <br>
 <br>
 To-Dos Milestone 'QA Backup':<br>
@@ -34,6 +38,7 @@ To-Dos Milestone 'Webserver' (2017):<br>
 - Move LV-Crew.org to VPS<br>
 - Blockpage + AdSense (Google-Ads) (Moneytising)<br>
 - Counter for Blockpage<br>
+- Create only a vhosts (copy) if the log says that there was a SSL-Attempt for that domain -> Script to create vhosts (copy)<br>
 - SSL<br>
 - Updater http://wingup.org/<br>
 - Fix Readme.html (+ new Screenshots) + Help<br>
@@ -55,6 +60,7 @@ To-Dos Milestone 'Greyhound':<br>
 <br>
 To-Dos Milestone 'QA 2018':<br>
 - NSIS-Installer (NullSoft-Installer)<br>
+- NSIS: Del hosts.tmp<br>
 <br>
 <br>
 To-Dos Milestone 'Multi-Platform/Multi-Language' (2018):<br>
@@ -66,8 +72,10 @@ To-Dos Milestone 'Multi-Platform/Multi-Language' (2018):<br>
 <br>
 To-Dos Milestone 'NetTweaker':<br>
 - Block with Firewall<br>
+- Block IP4 & IP6<br>
 - 'Manage Firewall' in Tools<br>
 - 'Close UPnP-Ports' in Tools (https://en.wikipedia.org/wiki/Universal_Plug_and_Play)<br>
+- Use IIS<br>
 <br>
 <br>
 To-Dos Milestone 'More Moneytising':<br>
@@ -100,6 +108,11 @@ To-Dos Milestone 'Global Domination':<br>
 :v<br>
 <br>
 <br>
+To-Dos Milestone 'Backlog':<br>
+- Use INI, CFG, SQLite (Abstraction Layer?)<br>
+- Scheduled System Task: Set Time<br>
+<br>
+<br>
 <h3><b>More To-Dos:</b></h3>
 To-Dos Branding:<br>
 - Improve Link to http://HostsManager.LV-Crew.org<br>
@@ -115,7 +128,6 @@ To-Dos Beat:<br>
 To-Dos Data Storage:<br>
 - Hosts-Files-List (multiple sources)<br>
 - Load local files in Hosts-Files-List, too<br>
-- Use INI, CFG, SQLite<br>
 - Tags and descriptions to sources<br>
 - Redirects per list<br>
 - Redirected to any IP/Path (localhost, too)<br>
@@ -131,7 +143,6 @@ To-Dos more Windows Integration:<br>
 <br>
 To-Dos better Windows Integration:<br>
 - Systray-Icon<br>
-- Scheduled System Task: Set Time<br>
 - Start at boot<br>
 <br>
 <br>
@@ -140,7 +151,6 @@ To-Dos Blockpage(s):<br>
 <br>
 <br>
 <h3><b>Ideas:</b></h3>
-- Block IP4 & IP6<br>
 - hostsfile temporary off<br>
 - Milestone-Names in About<br>
 <br>
