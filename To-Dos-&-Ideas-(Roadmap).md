@@ -7,7 +7,7 @@ Include Readme.html?<br>
 Remove Readme.txt?<br>
 Use local Readme.html?<br>
 Include Readme.md?<br>
-- Include new LICENSE?<br>
+- Include new LICENSE.rtf?<br>
 - Make new Screenshots<br>
 - Release it<br>
 - UPD sf.net<br>
@@ -60,6 +60,7 @@ To-Dos Milestone 'Greyhound':<br>
 <br>
 To-Dos Milestone 'QA 2018':<br>
 - NSIS-Installer (NullSoft-Installer)<br>
+- NSIS: Del old shortcut<br>
 - NSIS: Del hosts.tmp<br>
 <br>
 <br>
