@@ -140,6 +140,7 @@ More To-Dos Hosts-Files-List:<br>
 <br>
 To-Dos more Windows Integration:<br>
 - Place data in %PROGRAMDATA%\LV-Crew\HostsManager\ (UseLocalDir.txt for archive)<br>
+- Tool to deactivate the 'Benutzerkontensteuerung'<br>
 <br>
 <br>
 To-Dos better Windows Integration:<br>
