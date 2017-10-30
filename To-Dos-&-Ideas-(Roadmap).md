@@ -2,36 +2,19 @@ A 'small' roadmap in a to-dos-stlye and some ideas... ;-)<br>
 <br>
 <br>
 <h3><b>Roadmap:</b></h3>
-Things to do / New ones (Now):<br>
-Include Readme.html?<br>
-Remove Readme.txt?<br>
-Use local Readme.html?<br>
-Include Readme.md?<br>
+Things to do / New ones (Now) (from QA):<br>
 - Include new LICENSE.rtf?<br>
 - Make new Screenshots<br>
 - Release it<br>
 - UPD sf.net<br>
 - Check with VirusTotal.com<br>
+<br>
+<br>
+To-Dos Milestone 'QA 2017/11-1':<br>
 - Write-order hostsfile<br>
 - Better 'Find Duplicates'-Algorithm<br>
-<br>
-<br>
-To-Dos Milestone 'QA 2017/10-2':<br>
-- Blockpage intern as Blockpage (is DefaultBlankHost)<br>
 - Code cleanup (Refactoring) (rename functions)<br>
-- "Downloading"-Msg<br>
-- Use Temp-Folder<br>
-- No replace of IP when URL have big letters<br>
 - 'Replace IP': None<br>
-- Antivir-Form in app or new icon + window name<br>
-- Editor-Form: icon + window name?<br>
-<br>
-<br>
-To-Dos Milestone 'QA Backup':<br>
-- Create backup for first run (1x Auto-Backup)<br>
-- .HostsManager.bak<br>
-- "Reset Host File" to Backup<br>
-- Add 'Set User DNS' to Tools<br>
 <br>
 <br>
 To-Dos Milestone 'Webserver' (2017):<br>
