@@ -13,6 +13,7 @@ Play MP3 and WAV as background music again<br>
 Play random sound (config 'random')<br>
 Use bass32.dll & bass64.dll<br>
 Remove warnings by compile<br>
+'Entrys' -> 'Entries'<br>
 <br>
 <br>
 To-Dos Milestone 'QA 2017/11-2':<br>
