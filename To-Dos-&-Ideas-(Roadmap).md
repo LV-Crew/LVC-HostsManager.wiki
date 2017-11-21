@@ -8,13 +8,16 @@ Things to do / New ones (Now) (from QA):<br>
 - Release it<br>
 - UPD sf.net<br>
 - Check with VirusTotal.com<br>
+updater/check for updates -> Branding.ini<br>
+Play MP3 and WAV as background music again<br>
+Play random sound (config 'random')<br>
+Use bass32.dll & bass64.dll<br>
+Remove warnings by compile<br>
 <br>
 <br>
-To-Dos Milestone 'QA 2017/11-1':<br>
-- Write-order hostsfile<br>
-- Better 'Find Duplicates'-Algorithm<br>
+To-Dos Milestone 'QA 2017/11-2':<br>
 - Code cleanup (Refactoring) (rename functions)<br>
-- 'Replace IP': None<br>
+- 'Sanitize hostsfile'<br>
 <br>
 <br>
 To-Dos Milestone 'Webserver' (2017):<br>
@@ -95,6 +98,7 @@ To-Dos Milestone 'Global Domination':<br>
 To-Dos Milestone 'Backlog':<br>
 - Use INI, CFG, SQLite (Abstraction Layer?)<br>
 - Scheduled System Task: Set Time<br>
+- 'Replace IP': None<br>
 <br>
 <br>
 <h3><b>More To-Dos:</b></h3>
