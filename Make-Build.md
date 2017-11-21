@@ -2,23 +2,24 @@ Requirements:<br>
 https://github.com/LV-Crew/HostsManager/wiki/Some-Dev-Notes<br>
 <br>
 Building:<br>
-Update Branding.ini<br>
-Run Make.Packages.bat<br>
+- Update Branding.ini<br>
+- Run Make.Packages.bat<br>
 <br>
-Installer configs:<br>
-can be found in .\make<br>
-paths have to be adjusted.<br>
-version number has to be updated<br>
-build installers<br>
+InstallForge-Installer:<br>
+- Configs can be found in .\make<br>
+- Paths have to be adjusted<br>
+- Version number has to be updated<br>
+- Build installers<br>
 <br>
-Commit Repo<br>
-Upload Release w/ Versioning and Millstone-Name + Changelog<br>
-Upload Release to sf.net<br>
+Upload<br>
+- Commit Repo<br>
+- Upload Release w/ Versioning and Millstone-Name + Changelog<br>
+- Upload Release to sf.net<br>
 <br>
-Make Clone:<br>
-Update Branding.ini<br>
-Run Make.Packages.2.bat<br>
-Make InstallForge<br>
-Commit Repo<br>
-Upload Release w/ Versioning and Millstone-Name + Changelog<br>
-Upload Release to sf.net<br>
+Make Clone(s):<br>
+- Update Branding.ini<br>
+- Run Make.Packages.2.bat<br>
+- Make InstallForge<br>
+- Commit Repo<br>
+- Upload Release w/ Versioning and Millstone-Name + Changelog<br>
+- Upload Release to sf.net<br>
