@@ -8,7 +8,7 @@ Things to do / New ones (Now) (from QA):<br>
 - Release it<br>
 - UPD sf.net<br>
 - Check with VirusTotal.com<br>
-updater/check for updates -> Branding.ini<br>
+Updater/Check for Updates -> Branding.ini<br>
 Play MP3 and WAV as background music again<br>
 Play random sound (config 'random')<br>
 Use bass32.dll & bass64.dll<br>
