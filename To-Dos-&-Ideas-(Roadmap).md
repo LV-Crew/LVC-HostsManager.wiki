@@ -16,6 +16,7 @@ Remove warnings by compile<br>
 Check for DLLs and give error if one is missing<br>
 hphosts is not checked after start of app (but should be with settings)<br>
 Can't turn off sound with checkbox<br>
+'ipconfig /flushdns' after hostsfile upd<br>
 <br>
 <br>
 To-Dos Milestone 'QA 2017/11-2':<br>
