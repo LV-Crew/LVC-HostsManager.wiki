@@ -23,6 +23,8 @@ Options: 'Redirect to custom IP' doesn't check the format of the entered value<b
 Tools/Help: 'hostsfile' -> 'hosts file'<br>
 Tools/Help: 'entrys' -> 'entries'<br>
 Tools/Help: 'removes' -> 'Removes'<br>
+Option: 'Custom hosts file URLs' -> 'Custom hosts files URLs'<br>
+Error-handling when no list is selected for update<br>
 <br>
 <br>
 To-Dos Milestone 'QA 2017/11-2':<br>
