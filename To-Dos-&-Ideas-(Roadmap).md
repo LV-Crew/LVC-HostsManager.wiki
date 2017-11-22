@@ -25,6 +25,7 @@ Tools/Help: 'entrys' -> 'entries'<br>
 Tools/Help: 'removes' -> 'Removes'<br>
 Option: 'Custom hosts file URLs' -> 'Custom hosts files URLs'<br>
 Error-handling when no list is selected for update<br>
+Recheck algorithm for auto-backup<br>
 <br>
 <br>
 To-Dos Milestone 'QA 2017/11-2':<br>
