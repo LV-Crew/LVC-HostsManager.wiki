@@ -20,6 +20,9 @@ Can't turn off sound with checkbox<br>
 Automatic Deduplicating<br>
 Options: 'Redirect to custom IP' doesn't check the format of the entered value<br>
 'Disable DNS Service' <-> 'Enable DNS-Client service' + Text (?)<br>
+Tools/Help: 'hostsfile' -> 'hosts file'<br>
+Tools/Help: 'entrys' -> 'entries'<br>
+Tools/Help: 'removes' -> 'Removes'<br>
 <br>
 <br>
 To-Dos Milestone 'QA 2017/11-2':<br>
