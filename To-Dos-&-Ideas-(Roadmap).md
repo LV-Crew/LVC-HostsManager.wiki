@@ -13,8 +13,9 @@ Play MP3 and WAV as background music again<br>
 Play random sound (config 'random')<br>
 Use bass32.dll & bass64.dll<br>
 Remove warnings by compile<br>
-'Entrys' -> 'Entries'<br>
 Check for DLLs and give error if one is missing<br>
+hphosts is not checked after start of app (but should be with settings)<br>
+Can't turn off sound with checkbox<br>
 <br>
 <br>
 To-Dos Milestone 'QA 2017/11-2':<br>
