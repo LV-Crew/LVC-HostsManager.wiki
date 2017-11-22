@@ -18,6 +18,7 @@ hphosts is not checked after start of app (but should be with settings)<br>
 Can't turn off sound with checkbox<br>
 'ipconfig /flushdns' after hostsfile upd (if DNS is running)<br>
 Automatic Deduplicating<br>
+Options: 'Redirect to custom IP' doesn't check the format of the entered value<br>
 <br>
 <br>
 To-Dos Milestone 'QA 2017/11-2':<br>
