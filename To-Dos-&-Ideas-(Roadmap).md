@@ -14,6 +14,7 @@ Play random sound (config 'random')<br>
 Use bass32.dll & bass64.dll<br>
 Remove warnings by compile<br>
 'Entrys' -> 'Entries'<br>
+Check for DLLs and give error if one is missing<br>
 <br>
 <br>
 To-Dos Milestone 'QA 2017/11-2':<br>
