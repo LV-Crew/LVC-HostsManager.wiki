@@ -14,8 +14,6 @@ Play random sound (config 'random')<br>
 Use bass32.dll & bass64.dll<br>
 Remove warnings by compile<br>
 Check for DLLs and give error if one is missing<br>
-hphosts is not checked after start of app (but should be with settings)<br>
-Can't turn off sound with checkbox<br>
 'ipconfig /flushdns' after hostsfile upd (if DNS is running)<br>
 Automatic Deduplicating<br>
 Options: 'Redirect to custom IP' doesn't check the format of the entered value<br>
@@ -29,11 +27,12 @@ Recheck algorithm for auto-backup<br>
 Option for redirect to 0.0.0.0<br>
 General memory reduction<br>
 Set auto-update days<br>
+Mainframe: Counters doesn't get refreshed after hosts file update<br>
 <br>
 <br>
 To-Dos Milestone 'QA 2017/11-2':<br>
 - Code cleanup (Refactoring) (rename functions)<br>
-- 'Sanitize hostsfile'<br>
+- 'Sanitize hosts file'<br>
 <br>
 <br>
 To-Dos Milestone 'Webserver' (2017):<br>
