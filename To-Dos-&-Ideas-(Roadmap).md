@@ -33,6 +33,8 @@ Can't delete Backup-Files<br>
 Build for .NET v4.5 or v4.6<br>
 Naming Backup-Files<br>
 Options/SB: 'Blocks Facebook, Twitter & Co.!'<br>
+Use https://hosts-file.net/?s=classifications<br>
+Use hbypass.zip or whitelist?<br>
 <br>
 <br>
 To-Dos Milestone 'QA 2017/11-2':<br>
