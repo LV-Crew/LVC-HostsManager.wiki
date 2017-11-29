@@ -35,6 +35,8 @@ Naming Backup-Files<br>
 Options/SB: 'Blocks Facebook, Twitter & Co.!'<br>
 Use https://hosts-file.net/?s=classifications<br>
 Use hbypass.zip or whitelist?<br>
+Allow usage of archives (ZIP-Files)<br>
+Allow usage of local files<br>
 <br>
 <br>
 To-Dos Milestone 'QA 2017/11-2':<br>
