@@ -6,7 +6,7 @@
 <h3><b>What you need to build:</b></h3>
 - Microsoft Windows 7-10 or equal<br>
 - Microsoft .NET v4.0 or above<br>
-- Build with Microsoft Visual Studio 2017 Community Edition (v15.4.0)<br>
+- Build with Microsoft Visual Studio 2017 Community Edition (v15.6.5)<br>
 - Use the BASS.NET-Library (for .NET v4.0) from [https://www.un4seen.com/](https://www.un4seen.com/) in version 2.4.12.7<br>
 - Use the BASS-Library from [https://www.un4seen.com/](https://www.un4seen.com/) in version 2.4.12<br>
 - Make.Packages.bat use WinZip Command Line Tool ([http://www.winzip.com/win/en/downcl.html](http://www.winzip.com/win/en/downcl.html))<br>
