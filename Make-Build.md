@@ -1,25 +1,29 @@
-Requirements:<br>
-- https://github.com/LV-Crew/HostsManager/wiki/Some-Dev-Notes<br>
+Requirements:
+- https://github.com/LV-Crew/HostsManager/wiki/Some-Dev-Notes
 <br>
-Building:<br>
-- Update Branding.ini<br>
-- Run Make.Packages.bat<br>
+
+Building:
+- Update Branding.ini
+- Run Make.Packages.bat
 <br>
-InstallForge-Installer:<br>
-- Configs can be found in .\make<br>
-- Paths have to be adjusted<br>
-- Version number has to be updated<br>
-- Build installers<br>
+
+InstallForge-Installer:
+- Configs can be found in .\make
+- Paths have to be adjusted
+- Version number has to be updated
+- Build installers
 <br>
-Upload<br>
-- Commit Repo<br>
-- Upload Release w/ Versioning and Milestone-Name + Changelog<br>
+
+Upload:
+- Commit Repo
+- Upload Release w/ Versioning and Milestone-Name + Changelog
 - Upload Release to sf.net<br>
 <br>
-Make Clone(s):<br>
-- Update Branding.ini<br>
-- Run Make.Packages.2.bat<br>
-- Make InstallForge<br>
-- Commit Repo<br>
-- Upload Release w/ Versioning and Milestone-Name + Changelog<br>
-- Upload Release to sf.net<br>
+
+Make Clone(s):
+- Update Branding.ini
+- Run Make.Packages.2.bat
+- Make InstallForge
+- Commit Repo
+- Upload Release w/ Versioning and Milestone-Name + Changelog
+- Upload Release to sf.net
