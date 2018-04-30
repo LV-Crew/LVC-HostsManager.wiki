@@ -1,9 +1,13 @@
 ### Requirements:
 - https://github.com/LV-Crew/HostsManager/wiki/Some-Dev-Notes
 
+<br>
+
 ### Building:
 - Update Branding.ini
 - Run Make.Packages.bat
+
+<br>
 
 ### InstallForge-Installer:
 - Configs can be found in .\make
@@ -11,10 +15,14 @@
 - Version number has to be updated
 - Build installers
 
+<br>
+
 ### Upload:
 - Commit Repo
 - Upload Release w/ Versioning and Milestone-Name + Changelog
 - Upload Release to sf.net<br>
+
+<br>
 
 ### Make Clone(s):
 - Update Branding.ini
